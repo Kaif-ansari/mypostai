@@ -1,0 +1,20 @@
+# dependencies
+/node_modules
+/.npm-cache
+
+# next.js
+/.next
+/out
+
+# local output
+*.log
+/data
+/public/generated
+
+# misc
+.DS_Store
+*.pem
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
