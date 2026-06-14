@@ -89,7 +89,7 @@ export default function Home() {
         <motion.h1 initial={{opacity:0,y:15}} animate={{opacity:1,y:0}} transition={{delay:.08}}>One video.<br/><em>Everywhere.</em></motion.h1>
         <motion.p initial={{opacity:0,y:15}} animate={{opacity:1,y:0}} transition={{delay:.15}}>Find the moments people remember. Turn them into clips, posts, and a full month of content, ready before your coffee gets cold.</motion.p>
         <motion.div className="hero-actions" initial={{opacity:0,y:15}} animate={{opacity:1,y:0}} transition={{delay:.2}}><a className="primary" href="/studio"><Upload size={17}/> Analyze your first video <ArrowRight size={16}/></a><a className="secondary" href="#workflow"><CirclePlay size={17}/> See how it works</a></motion.div>
-        <div className="trust"><span><Check/> No credit card</span><span><Check/> First campaign free</span><span><Check/> Ready in 5 minutes</span></div>
+        <div className="trust"><span><Check/> Free to use</span><span><Check/> No credit card</span><span><Check/> Platform-ready downloads</span></div>
         <StudioPreview/>
         <div className="proof"><span>POWERING CONTENT FOR</span>{["CREATORS", "FOUNDERS", "PODCASTERS", "AGENCIES", "MARKETERS"].map(x=><b key={x}>{x}</b>)}</div>
       </section>
@@ -114,13 +114,13 @@ export default function Home() {
       </section>
 
       <section id="pricing" className="section pricing">
-        <div className="section-tag"><Sparkles size={13}/> SIMPLE PRICING</div><h2>More content.<br/><em>Less overhead.</em></h2>
+        <div className="section-tag"><Sparkles size={13}/> FREE ACCESS</div><h2>Create clips for free.<br/><em>No payment wall.</em></h2>
         <div className="price-grid">
-          {[["Creator","£19","For creators building momentum",["10 videos / month","100 AI-generated clips","Captions & content writing"],"Start creating"],["Pro","£49","For creators ready to scale",["50 videos / month","Unlimited clips","Scheduling, analytics & branding"],"Start with Pro"],["Agency","£149","For teams managing content",["Unlimited client workspaces","White-label exports","Team access & priority support"],"Book a demo"]].map((p,i)=><article className={i===1?"popular":""} key={p[0] as string}>{i===1&&<span className="popular-label">MOST POPULAR</span>}<h3>{p[0]}</h3><p>{p[2]}</p><div className="cost"><b>{p[1]}</b><span>/ month</span></div><button className={i===1?"primary":"secondary"}>{p[4]} <ArrowRight size={14}/></button><ul>{(p[3] as string[]).map(x=><li key={x}><Check size={14}/>{x}</li>)}</ul></article>)}
+          {[["Free","£0","For creators, founders, and teams repurposing content",["YouTube URL processing","AI-detected clips","Platform-specific MP4 downloads"],"Start free"],["Creator Tools","£0","Everything needed to create social-ready clips today",["9:16, 4:5, 1:1, and 16:9 exports","Transcript-based moment detection","Project ZIP downloads"],"Open studio"],["Always Free","£0","No payment details required to process clips",["Fast adaptive processing","Manual clip timing edits","Download individual assets"],"Try now"]].map((p,i)=><article className={i===0?"popular":""} key={p[0] as string}>{i===0&&<span className="popular-label">FREE</span>}<h3>{p[0]}</h3><p>{p[2]}</p><div className="cost"><b>{p[1]}</b><span>/ now</span></div><a className={i===0?"primary":"secondary"} href="/studio">{p[4]} <ArrowRight size={14}/></a><ul>{(p[3] as string[]).map(x=><li key={x}><Check size={14}/>{x}</li>)}</ul></article>)}
         </div>
       </section>
 
-      <section className="cta"><div className="ambient c1"/><div className="section-tag"><Sparkles size={13}/> YOUR NEXT MONTH OF CONTENT</div><h2>It starts with<br/><em>one upload.</em></h2><p>Turn your next recording into a complete, ready-to-publish campaign in minutes.</p><a className="primary" href="/studio"><Plus size={16}/> Create your first campaign <ArrowRight size={16}/></a><small>No credit card required · First campaign is free</small></section>
+      <section className="cta"><div className="ambient c1"/><div className="section-tag"><Sparkles size={13}/> YOUR NEXT MONTH OF CONTENT</div><h2>It starts with<br/><em>one upload.</em></h2><p>Turn your next recording into a complete, ready-to-download clip set for free.</p><a className="primary" href="/studio"><Plus size={16}/> Create free clips <ArrowRight size={16}/></a><small>No credit card required · Free access is enabled</small></section>
       <footer><Logo/><p>One video. A month of content. Everywhere.</p><div><a>Product</a><a>Pricing</a><a>Privacy</a><a>Terms</a></div><span>© 2026 MyPostAI</span></footer>
     </main>
   );

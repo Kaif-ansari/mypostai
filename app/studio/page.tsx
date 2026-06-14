@@ -92,21 +92,21 @@ export default function StudioPage() {
     <main className="studio-page">
       <header className="product-header">
         <Link href="/" className="product-logo"><span><Play size={12} fill="currentColor"/></span>MyPost<b>AI</b></Link>
-        <div><span className="trial-badge">Free trial · 1 project</span><Link href="/"><ArrowLeft size={14}/> Back to site</Link></div>
+        <div><span className="trial-badge">Free access</span><Link href="/"><ArrowLeft size={14}/> Back to site</Link></div>
       </header>
 
       {!job ? (
         <section className="intake">
           <div className="intake-label"><Sparkles size={14}/> NEW CONTENT PROJECT</div>
           <h1>Turn a YouTube video<br/>into <em>ready-to-post clips.</em></h1>
-          <p>Paste a public YouTube URL. MyPostAI analyzes available English captions, finds up to five strong moments, downloads only those ranges, and renders social-ready MP4s.</p>
+          <p>Paste a public YouTube URL. MyPostAI analyzes available English captions, finds strong moments, downloads only the needed media, and renders social-ready MP4s for free.</p>
           <form onSubmit={submit}>
             <Youtube size={20}/>
             <input aria-label="YouTube URL" placeholder="https://youtube.com/watch?v=..." value={url} onChange={event => setUrl(event.target.value)} required/>
             <button disabled={submitting}>{submitting ? <LoaderCircle className="spin" size={16}/> : <Sparkles size={16}/>} Analyze video</button>
           </form>
           {error ? <div className="form-error"><AlertCircle size={15}/>{error}</div> : null}
-          <div className="real-notice"><AlertCircle size={15}/><p><b>Fast range processing, no demo data.</b> Long videos are never downloaded in full. Only the detected moments are fetched and rendered at 720p. Publishing and face-tracked reframing stay disabled until their required provider credentials and vision service are configured.</p></div>
+          <div className="real-notice"><AlertCircle size={15}/><p><b>Free processing, no demo data.</b> Long videos use adaptive downloading so only the needed media is fetched when possible. Your clips export as platform-ready MP4s. Publishing and face-tracked reframing stay disabled until their required provider credentials and vision service are configured.</p></div>
           <div className="intake-grid">
             <div><Link2/><b>1. Extract</b><span>Video, audio, metadata, captions</span></div>
             <div><Sparkles/><b>2. Analyze</b><span>Hooks, opinions, useful moments</span></div>

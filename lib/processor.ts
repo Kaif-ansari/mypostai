@@ -243,7 +243,7 @@ export async function processJob(id: string) {
       uploader?: string;
       formats?: { height?: number; ext?: string; vcodec?: string; acodec?: string; filesize?: number; filesize_approx?: number }[];
     };
-    if (!metadata.duration || metadata.duration > 5400) throw new Error("Free-trial processing supports videos up to 90 minutes.");
+    if (!metadata.duration || metadata.duration > 5400) throw new Error("Processing currently supports videos up to 90 minutes.");
     await updateJob(id, { title: metadata.title, duration: metadata.duration, thumbnail: metadata.thumbnail, channel: metadata.uploader, progress: 15, stage: "Finding the strongest moments" });
     await run(ytDlpPath, [
       "--no-playlist", "--no-warnings", "--socket-timeout", "15", "--retries", "2",
